@@ -1,0 +1,24 @@
+# 🧾 Sistema de Vendas
+
+## 📌 Sobre
+Sistema web de vendas com controle de estoque e caixa.
+
+## 🚀 Funcionalidades
+- Cadastro de produtos
+- Registro de vendas
+- Controle de estoque
+- Fechamento de caixa
+
+## 🛠️ Tecnologias
+- PHP
+- MySQL
+- JavaScript
+
+## ⚙️ Como rodar
+1. Coloque em /htdocs
+2. Importe o banco em /database
+
+
+## 👨‍💻 Autor
+Liniker Santos Santana
+linikersantana13@gmail.com
